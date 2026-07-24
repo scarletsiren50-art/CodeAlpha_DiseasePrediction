@@ -20,7 +20,7 @@ The project compares multiple classification algorithms and deploys the best-per
 The Heart Disease Prediction System is deployed using Streamlit Community Cloud.
 
 **Live Demo:**  
-https://codealphadiseaseprediction-lduexq5uuabs5hmya6waay.streamlit.app
+[Disease Prediction System](https://codealphadiseaseprediction-lduexq5uuabs5hmya6waay.streamlit.app)
 
 ---
 
