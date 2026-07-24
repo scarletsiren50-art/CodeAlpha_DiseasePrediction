@@ -15,6 +15,21 @@ The project compares multiple classification algorithms and deploys the best-per
 
 ---
 
+## 🌐 Live Application
+
+The Heart Disease Prediction System is deployed using Streamlit Community Cloud.
+
+**Live Demo:**  
+https://codealphadiseaseprediction-lduexq5uuabs5hmya6waay.streamlit.app
+
+---
+
+## 🚀 Deployed Application
+
+![Deployed Application](outputs/04_deployed_application.png)
+
+---
+
 ## 📌 Project Overview
 
 The objective of this project is to build a machine learning system for disease prediction using structured medical data.
@@ -240,6 +255,7 @@ Regression Forest
 ### ROC Curves
 
 ![ROC Curves](outputs/roc_curve.png)
+
 
 ---
 
